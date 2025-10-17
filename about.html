@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>ANHESES Housing and Employment</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css"/>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+
+</head>
+  <body>
+      
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark" style="border-radius: 15px; margin: 20px; padding: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+  <a class="navbar-brand" href="#">ANHESES</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="index.html"
+           style="border: 1px solid green; border-radius: 12px; padding: 8px 16px; margin: 5px; color: white;">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="about.html"
+           style="border: 1px solid green; border-radius: 12px; padding: 8px 16px; margin: 5px; color: white;">About</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="services.html"
+           style="border: 1px solid green; border-radius: 12px; padding: 8px 16px; margin: 5px; color: white;">Services</a>
+      </li>
+     
+      <li class="nav-item">
+        <a class="nav-link" href="contact.html"
+           style="border: 1px solid green; border-radius: 12px; padding: 8px 16px; margin: 5px; color: white;">Contact</a>
+      </li>
+    </ul>
+
+    <!-- Optional Close button (mobile only) -->
+    <button type="button" class="btn btn-outline-danger d-lg-none mt-3"
+            data-toggle="collapse" data-target="#navbarNav"
+            style="border-radius: 12px; width: 100%;">
+      Close ✖
+    </button>
+  </div>
+</nav>
+
+
+ 
+
+
+ <div class="background-about">About US</div>
+  <h1 class="abo"><font color="white">About US</font>  </h1>
+  <div class="abo-text">
+    <p>
+      At <strong>Anheses</strong>, we believe that a home is more than just a roof over one’s head—it is the foundation upon which lives are built, families are nurtured, and communities grow. Housing is a fundamental human need, and yet, across the globe, millions still face insecurity, displacement, and inadequate living conditions. This is not just a crisis of shelter, but a deeper issue of access, equity, and opportunity.
+    </p>
+    
+    <div id="moreText" class="read-more-content">
+      <p>
+        Anheses was founded with a clear and urgent mission: to lead the way in creating inclusive, sustainable, and community-driven housing and development solutions that serve everyone—regardless of income, background, or geography.
+      </p>
+      <p>
+        Our vision is rooted in the idea that development should be equitable. Too often, the benefits of urban and regional development are concentrated in the hands of a few, while marginalized communities are left behind or displaced. At Anheses, we are actively challenging that model by placing fairness, dignity, and long-term sustainability at the heart of everything we do...
+      </p>
+      <!-- Add the rest of the hidden text here -->
+    </div>
+  
+    <button class="read-more-button" onclick="toggleReadMore()">Read More</button>
+  </div>
+  
+  <script>
+    function toggleReadMore() {
+      const moreText = document.getElementById("moreText");
+      const btn = document.querySelector(".read-more-button");
+      if (moreText.style.display === "none" || moreText.style.display === "") {
+        moreText.style.display = "block";
+        btn.textContent = "Read Less";
+      } else {
+        moreText.style.display = "none";
+        btn.textContent = "Read More";
+      }
+    }
+  </script>
+
+  <h3 class="mission">Our Team Mission</h3>
+  <div class="image-column">
+      <img src="images/mission.jpg" alt="Anheses housing project">
+    </div>
+    
+  <div class="section-container">
+    <div class="text-column">
+      <h2><font color="whitesmoke">Our Mission</font> </h2>
+      <p>
+        At <strong>Anheses</strong>, we believe that everyone deserves a place to call home. Our mission is to redefine housing not just as shelter, but as a catalyst for opportunity, dignity, and connection. We are dedicated to developing inclusive, sustainable communities where people from all walks of life can live safely and affordably. We go beyond the basics of construction to integrate education, healthcare access, green space, and economic opportunity into our developments, empowering residents to build better lives.
+      </p>
+      <p>
+        We are driven by the belief that housing should uplift communities, not displace them. That's why Anheses champions participatory planning, listening to the needs and aspirations of residents before breaking ground. From energy-efficient materials to modern infrastructure, our projects are designed with care for both people and the planet. By embracing innovation and local collaboration, we aim to close the housing gap with dignity and vision.
+      </p>
+  
+      <h2><font color="whitesmoke">Our Vision</font>  </h2>
+      <p>
+        Our vision is to build a future where housing is recognized as a universal right, and no one is left behind. We imagine a world where communities are designed not only to be livable but to thrive—where equity is woven into every neighborhood and sustainability is a standard, not a feature. At Anheses, we envision cities and towns that are diverse, connected, and resilient.
+      </p>
+      <p>
+        We strive to be a leader in a movement that puts humanity at the heart of development. By scaling our impact without compromising our values, we aim to inspire change in how housing is approached globally. With each new home, we’re building more than walls—we’re building trust, stability, and hope for generations to come.
+      </p>
+    </div>
+  
+  </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">ANHESES HOUSING AND EMPLOYMENT FOR ALL</div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+  <div class="footer-section contact-info">
+        <h4>Contact Us</h4>
+        <p><i class="fas fa-map-marker-alt"></i>Unit 1203 – 1360 Danforth Road
+Scarborough, ON
+M1J 1G4
+Canada
+</p>
+        <p><i class="fas fa-phone-alt"></i>+19055986207</p>
+        <p><i class="fas fa-envelope"></i>ceo@anheses.org</p>
+      <div class="social-icons">
+  <a href="#"><i class="fab fa-facebook-f"></i></a>
+  <a href="#"><i class="fab fa-twitter"></i></a>
+  <a href="#"><i class="fab fa-instagram"></i></a>
+  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+ <h6>Design and Develop by  <font color="darkorange">Hameed Anwari</font> </h6>
+  </footer>
+
+  </body>
